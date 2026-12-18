@@ -1,0 +1,6 @@
+# 本地工具与临时文件，不进入仓库
+_tools/
+*.bak
+*.log
+__pycache__/
+.server.json
